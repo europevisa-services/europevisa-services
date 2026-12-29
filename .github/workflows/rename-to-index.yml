@@ -10,7 +10,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Rename file to index.html
         run: |
-          git mv europe-visa-services-website.html index.html
+          git mv -f europe-visa-services-website.html index.html
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Rename website to index.html"
